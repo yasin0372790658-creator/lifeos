@@ -1,0 +1,21 @@
+{
+  "datasetId": "international-events",
+  "provider": "LifeOS builtin (curated UN/WHO observance dates)",
+  "version": "2026.09.01.1",
+  "language": "fa",
+  "priority": 30,
+  "license": "CC0-1.0 (curated public-domain facts)",
+  "events": [
+    { "id": "int-newyear", "title": "آغاز سال نو میلادی", "titleEn": "New Year's Day", "category": "publicHoliday", "eventType": "PublicHoliday", "isHoliday": true, "fixedGregorian": { "m": 1, "d": 1 } },
+    { "id": "int-valentine", "title": "روز عشق — والنتاین", "titleEn": "Valentine's Day", "category": "cultural", "eventType": "CulturalDay", "fixedGregorian": { "m": 2, "d": 14 } },
+    { "id": "int-women", "title": "روز جهانی زن", "titleEn": "International Women's Day", "category": "international", "eventType": "InternationalDay", "fixedGregorian": { "m": 3, "d": 8 } },
+    { "id": "int-nowruz-int", "title": "روز جهانی نوروز", "titleEn": "International Nowruz Day", "category": "international", "eventType": "InternationalDay", "fixedGregorian": { "m": 3, "d": 21 } },
+    { "id": "int-earth", "title": "روز جهانی زمین", "titleEn": "Earth Day", "category": "international", "eventType": "InternationalDay", "fixedGregorian": { "m": 4, "d": 22 } },
+    { "id": "int-labor", "title": "روز جهانی کارگر", "titleEn": "International Workers' Day", "category": "publicHoliday", "eventType": "PublicHoliday", "isHoliday": true, "fixedGregorian": { "m": 5, "d": 1 } },
+    { "id": "int-music", "title": "روز جهانی موسیقی", "titleEn": "World Music Day", "category": "international", "eventType": "InternationalDay", "fixedGregorian": { "m": 6, "d": 21 } },
+    { "id": "int-teacher", "title": "روز جهانی معلم", "titleEn": "World Teachers' Day", "category": "international", "eventType": "InternationalDay", "fixedGregorian": { "m": 10, "d": 5 } },
+    { "id": "int-men", "title": "روز جهانی مرد", "titleEn": "International Men's Day", "category": "international", "eventType": "InternationalDay", "fixedGregorian": { "m": 11, "d": 19 } },
+    { "id": "int-human-rights", "title": "روز جهانی حقوق بشر", "titleEn": "Human Rights Day", "category": "international", "eventType": "InternationalDay", "fixedGregorian": { "m": 12, "d": 10 } },
+    { "id": "int-christmas", "title": "کریسمس — میلاد مسیح", "titleEn": "Christmas", "category": "publicHoliday", "eventType": "PublicHoliday", "isHoliday": true, "fixedGregorian": { "m": 12, "d": 25 } }
+  ]
+}

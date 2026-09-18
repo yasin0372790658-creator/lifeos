@@ -1,0 +1,32 @@
+{
+  "datasetId": "islamic-events",
+  "provider": "LifeOS builtin (curated; dates computed with the Umm al-Qura calendar)",
+  "version": "2026.09.01.1",
+  "language": "fa",
+  "priority": 20,
+  "license": "CC0-1.0 (curated public-domain facts)",
+  "events": [
+    { "id": "isl-newyear", "title": "آغاز سال نو قمری", "titleEn": "Islamic New Year", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 1, "d": 1 } },
+    { "id": "isl-muharram-start", "title": "آغاز ماه محرم", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 1, "d": 1 } },
+    { "id": "isl-tasua", "title": "تاسوعای حسینی", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 1, "d": 9 } },
+    { "id": "isl-ashura", "title": "عاشورای حسینی", "titleEn": "Ashura", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 1, "d": 10 } },
+    { "id": "isl-arbaeen", "title": "اَربعین حسینی", "titleEn": "Arbaeen", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 2, "d": 20 } },
+    { "id": "isl-prophet-death", "title": "رحلت رسول اکرم و شهادت امام حسن مجتبی", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 2, "d": 28 } },
+    { "id": "isl-reza", "title": "شهادت امام رضا", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 2, "d": 30 } },
+    { "id": "isl-hasan-askari", "title": "شهادت امام حسن عسکری", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 3, "d": 8 } },
+    { "id": "isl-mawlid", "title": "میلاد رسول اکرم و امام صادق", "titleEn": "Mawlid", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 3, "d": 17 } },
+    { "id": "isl-zeynab", "title": "ولادت حضرت زینب و روز پرستار", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 5, "d": 5 } },
+    { "id": "isl-fatemeh-death", "title": "شهادت حضرت فاطمه و روز زن و مادر", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 6, "d": 3 } },
+    { "id": "isl-hussain-birth", "title": "ولادت امام حسین و روز پاسدار", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 7, "d": 3 } },
+    { "id": "isl-ali-birth", "title": "ولادت امام علی و روز پدر", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 7, "d": 13 } },
+    { "id": "isl-mahdi-birth", "title": "ولادت امام زمان", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 8, "d": 15 } },
+    { "id": "isl-ramadan-start", "title": "آغاز ماه رمضان", "titleEn": "Start of Ramadan", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 9, "d": 1 } },
+    { "id": "isl-qadr-19", "title": "شب قدر (نوزدهم رمضان)", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 9, "d": 19 } },
+    { "id": "isl-ali-death", "title": "شهادت امام علی", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 9, "d": 21 } },
+    { "id": "isl-qadr-23", "title": "شب قدر (بیست‌وسوم رمضان)", "titleEn": "Laylat al-Qadr", "category": "islamic", "eventType": "Observance", "fixedHijri": { "m": 9, "d": 23 } },
+    { "id": "isl-eid-fitr-1", "title": "عید سعید فطر", "titleEn": "Eid al-Fitr", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "fixedHijri": { "m": 10, "d": 1 } },
+    { "id": "isl-eid-fitr-2", "title": "تعطیل به مناسبت عید سعید فطر", "category": "publicHoliday", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 10, "d": 2 } },
+    { "id": "isl-eid-adha", "title": "عید سعید قربان", "titleEn": "Eid al-Adha", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "fixedHijri": { "m": 12, "d": 10 } },
+    { "id": "isl-ghadir", "title": "عید سعید غدیر خم", "category": "islamic", "eventType": "PublicHoliday", "isHoliday": true, "isOfficial": true, "countryCode": "IR", "fixedHijri": { "m": 12, "d": 18 } }
+  ]
+}

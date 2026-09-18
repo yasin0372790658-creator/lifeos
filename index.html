@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      /* ضدفلش: تم ذخیره‌شده را قبل از اولین رندر روی <html> می‌گذارد تا صفحه با
+         رنگ اشتباه فلش نخورد. باید همان منطق store.tsx باشد:
+         dark = theme==='dark' || (theme=='light'?false:سیستم) — theme از lifeos.settings */
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem('lifeos.settings') || '{}')
+          var mode = s.theme
+          var isDark = mode === 'dark' ||
+            ((mode === undefined || mode === null || mode === 'auto') &&
+             window.matchMedia('(prefers-color-scheme: dark)').matches)
+          if (isDark) document.documentElement.classList.add('dark')
+        } catch (e) { /* ignore */ }
+      })()
+    </script>
+    <title>لایف‌اوس — مدیریت زندگی</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
